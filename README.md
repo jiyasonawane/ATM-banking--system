@@ -9,7 +9,8 @@ A console-based ATM simulation built in Java.
 - Withdraw money
 
 ## How to run
+'''
 javac *.java
 java Main
-
+'''
 Default PIN: 1234
